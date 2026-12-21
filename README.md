@@ -6,7 +6,7 @@
 <!-- Texto digitando -->
 <p align="center">
   <a href="https://github.com/MatheusMendesL">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=06B6D4&center=true&vCenter=true&width=620&lines=Construo+APIs+que+aguentam+o+tranco+%E2%9A%99%EF%B8%8F;REST%2C+gRPC+e+JWT+no+dia+a+dia+%F0%9F%94%90;Tudo+rodando+em+containers+%F0%9F%90%B3;Aprendendo+Angular+e+Cloud+%E2%98%81%EF%B8%8F" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=06B6D4&center=true&vCenter=true&width=620&lines=REST%2C+gRPC+e+JWT+no+dia+a+dia+%F0%9F%94%90;Tudo+rodando+em+containers+%F0%9F%90%B3;Aprendendo+Angular+e+Cloud+%E2%98%81%EF%B8%8F" alt="Typing SVG" />
   </a>
 </p>
 
